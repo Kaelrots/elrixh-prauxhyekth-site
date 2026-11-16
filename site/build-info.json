@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "buildId": "f4c0e768-543b-4f05-af92-de31aa902863",
-  "revision": "ab32d8b0cd87",
+  "buildId": "8ec7970d-c710-4343-b854-5c933fda7d82",
+  "revision": "ca1fe9ce90f3",
   "counts": {
     "documents": 659,
     "assets": 977,
@@ -62,32 +62,32 @@
     "world-navigation-v2",
     "world-search-facets"
   ],
-  "builtAt": "2026-11-16T03:31:44.381Z",
+  "builtAt": "2026-11-16T05:00:18.778Z",
   "worldData": {
     "entities.json": "05765205777758cf5c2f33bd067a304f088888f6a80eb257ab632f25b976d235",
     "atlas.json": "70354a2a0e0a0b35b8eb21eaee6e7669a4f2ce24b28a89cd6f70831280ef7384",
     "chronicle.json": "7e1d3500aee095946ad17ab37e446d3db9506ed34f82b03e675406bb50292996",
-    "graphs.json": "7ec3c2184dfff313424bee676e3384d4a0639d0269029da0bfeec9a32cc46e42"
+    "graphs.json": "fd3298a85fff80961df62a79817b2181a08e18e3effc374c890991b6b221f286"
   },
   "searchData": {
     "all": {
       "documents": 659,
-      "entrySha256": "a13804f244e1f27500ef2cabd066ec29432ab58063e6d3585bc1a0e8469f51aa"
+      "entrySha256": "23210dc4daf08c67fcd92341dc12d4c435bd5b67587cdb3b7bbd33a6857dd907"
     },
     "title": {
       "documents": 659,
-      "entrySha256": "32d6fb761c03e5660179e65de768ea6ce9c2a5d6ba4e5701c5e8464ce9243120"
+      "entrySha256": "c019e290f156d827db5bcf493ff53f7ef957a7a4d4794a2cfb4570caa1b73c77"
     },
     "body": {
       "documents": 657,
-      "entrySha256": "c1687bdada8d468ba691025a1dfb7b05bef877367194367814af777ad5ad918e"
+      "entrySha256": "ace2041260e2e8885fe32d009fe2e5bd447a691fab51f1a987604b302ebed899"
     }
   },
   "featurePages": {
-    "portal": "6692433b35e8f3c510d0ed17ad9d290c396dfa8c354e53fe774bca71ec10db29",
-    "entities": "5ba85fb18974516774f902ea9ec51823f62cc51c7f5bde0dad5cf1ea45c99fb8",
-    "atlas": "3c46c220b29bf65b6d782bea66e491b8e548371e611558c033699a870c1ac1c2",
-    "chronicle": "f873462f8cee383ac2402305843721319e52c292234da495e8cce4bc498369fe",
-    "graphs": "cf57e71707c268488964a3fc8dc3ccc598abd2aef121fc19ba4b76cfa2a7d299"
+    "portal": "ae6abff35fbaf8b5a53bbb6f1d5dc2d4614e785bea4af95854e339e5da6eea74",
+    "entities": "18f0f9098dc151d46e001afd11cf66532141e4c3bd37e4baaad10a03d0314cea",
+    "atlas": "6e88c511474333032cfd628fc42e4515b894f9859518afeaf86aa5520e0d5f85",
+    "chronicle": "b9cea487be49c8f7fc8f9f6288d9136335baa14979b6053be5b53dbab9954f66",
+    "graphs": "0c66f11489aebc2238894cc99a72eb0cce47d1f3659d5b81a21c8667534a6e75"
   }
 }
