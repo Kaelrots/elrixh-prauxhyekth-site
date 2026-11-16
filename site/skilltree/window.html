@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko" data-elp-build-id="763cbdbf-4120-4cd2-890d-4af03f07cd83">
+<html lang="ko" data-elp-build-id="f4c0e768-543b-4f05-af92-de31aa902863">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -83,11 +83,17 @@ p{margin:0;font-size:13.5px;line-height:1.6;color:#bcd3e0}
 #missing-card {max-width:36rem;max-height:100%;overflow:auto;margin:auto;padding:clamp(1rem,5vw,3rem);overflow-wrap:anywhere}
 #missing-card code {color:var(--gold)}
 #missing-card a {color:var(--holo)}
+#card-finder {position:absolute;z-index:6;top:25px;right:100px;width:310px}
+#card-finder input {width:100%;padding:8px 12px;background:#122539;color:var(--text);border:1px solid #50748c;font:inherit}
+#card-matches:not(:empty) {max-height:15rem;overflow:auto;background:#0b1828;border:1px solid #50748c;padding:.4rem}
+#card-matches a {display:block;padding:.45rem;color:var(--text)}
+#card-matches a:focus-visible {outline:2px solid var(--holo);outline-offset:-2px}
 #narrow-controls {display:none}
 #tree {pointer-events:none}
 #tree .node {pointer-events:auto}
 @media(max-width:1100px){
  html,body {height:auto;overflow:auto}
+ #card-finder {position:relative;inset:auto;width:100%;order:-1}
  #stage,#win {position:relative;width:100%;height:auto;transform:none!important}
  #win {display:flex;flex-direction:column;padding:12px;gap:10px}
  #win::before,#win::after,#bg,header,#bar .note {display:none}
@@ -117,6 +123,11 @@ p{margin:0;font-size:13.5px;line-height:1.6;color:#bcd3e0}
     <div class="tabs" id="tabs"></div>
     <div class="close">VER 1</div>
   </header>
+  <form id="card-finder" role="search" aria-label="전체 계열 카드 검색">
+    <input type="search" id="card-query" placeholder="전체 계열에서 카드명 또는 UID 찾기" aria-label="전체 계열 카드명 또는 UID" autocomplete="off" aria-controls="card-matches">
+    <div id="card-matches"></div>
+    <output id="card-count" aria-live="polite"></output>
+  </form>
   <div id="narrow-controls"><label>계열<select id="discipline-picker"></select></label><label>기법·변형<select id="node-picker"></select></label></div>
   <div class="panel" id="left"></div>
   <svg id="tree" viewBox="0 0 1600 1000"></svg>
@@ -393,6 +404,51 @@ function restore(){
  }
  open_(card?.name ?? query.get('d'),card?.id ?? query.get('sel'),false);
 }
+const finder = document.getElementById('card-finder');
+const queryInput = document.getElementById('card-query');
+const matches = document.getElementById('card-matches');
+const matchCount = document.getElementById('card-count');
+const normalizeQuery = value => value.normalize('NFC').trim().toLocaleLowerCase('ko');
+const cardIndex = ALL.flatMap(group => group.nodes.map(node => ({
+  group: group.name, node, text: normalizeQuery([node.name, node.uid, group.name].join(' '))
+})));
+function clearSearch() {
+  queryInput.value = '';
+  matches.replaceChildren();
+  matchCount.textContent = '';
+}
+queryInput.addEventListener('input', () => {
+  const terms = normalizeQuery(queryInput.value);
+  matches.replaceChildren();
+  if (!terms) { matchCount.textContent = ''; return; }
+  const words = terms.split(/\s+/);
+  const found = cardIndex.filter(card => words.every(word => card.text.includes(word)));
+  matchCount.textContent = found.length ? found.length + '개 카드' : '일치하는 카드가 없습니다.';
+  for (const {node, group} of found) {
+    const link = document.createElement('a');
+    const url = new URL(addressWindow.location.href);
+    url.searchParams.delete('d');
+    url.searchParams.delete('sel');
+    url.searchParams.set('uid', node.uid);
+    link.href = url.href;
+    if (hostFrame) link.target = '_parent';
+    link.textContent = node.name + ' · ' + group + ' · ' + node.uid;
+    link.addEventListener('click', event => {
+      if (event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      clearSearch();
+      open_(group, node.id);
+      const title = document.querySelector('#right h2');
+      if (title) { title.tabIndex = -1; title.focus(); }
+    });
+    matches.append(link);
+  }
+});
+finder.addEventListener('submit', event => { event.preventDefault(); matches.querySelector('a')?.click(); });
+finder.addEventListener('keydown', event => {
+  if (event.key === 'Escape') { event.preventDefault(); clearSearch(); queryInput.focus(); }
+  if (event.key === 'ArrowDown' && event.target === queryInput) { event.preventDefault(); matches.querySelector('a')?.focus(); }
+});
 const browse=document.getElementById('browse-disciplines');
 const listUrl=new URL(addressWindow.location.href);
 for(const key of ['uid','d','sel'])listUrl.searchParams.delete(key);
