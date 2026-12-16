@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "buildId": "3e673d55-cb65-4f06-9945-035907579826",
-  "revision": "84d6c4b362d3",
+  "buildId": "2c53ea24-aa7e-4879-b391-2568f2b35798",
+  "revision": "a4a4c15407c7",
   "counts": {
-    "documents": 836,
+    "documents": 854,
     "assets": 986,
-    "entities": 498,
-    "aliases": 194
+    "entities": 499,
+    "aliases": 212
   },
   "features": [
     "accessible-folder-controls",
@@ -62,32 +62,32 @@
     "world-navigation-v2",
     "world-search-facets"
   ],
-  "builtAt": "2026-12-15T01:53:58.606Z",
+  "builtAt": "2026-12-16T06:38:55.076Z",
   "worldData": {
-    "entities.json": "2b79ca4da36e0d6f52ad12f10a4c006de832c017a428cb61638b2e846562d772",
+    "entities.json": "66adce40f50217ce01202416afe538818a89847d98cf02d34f7794e1a122446e",
     "atlas.json": "70354a2a0e0a0b35b8eb21eaee6e7669a4f2ce24b28a89cd6f70831280ef7384",
     "chronicle.json": "1aa1b7a489b4f6abe7f13450356ca53295a214334c0079dd0ee95abf66f4d87d",
-    "graphs.json": "4f79dd897844bfa08a3ddc4e8f761523a5b815db44ff8df6196735f5ab7bcb68"
+    "graphs.json": "192ceb28b3dfff1a92c54906bce995b9b8f43301f3df26649a0a147c7b1da511"
   },
   "searchData": {
     "all": {
-      "documents": 836,
-      "entrySha256": "057c41f79828704ba232ffa980bc7ec84855462688732819f1bce7351a97a923"
+      "documents": 854,
+      "entrySha256": "f4c8cbe8b7b92589eb3130b6ee2144a23697abe5e16f44b6085887da79ca3ee9"
     },
     "title": {
-      "documents": 836,
-      "entrySha256": "491b4adc0de051bc4ada7511fe78c6efa16c06a2609ab46376b30d2aa1044ba4"
+      "documents": 854,
+      "entrySha256": "d5b9d42bf7b8b91355b96a63864ced8e034cd865b982f4e79f17eae6086b6b43"
     },
     "body": {
-      "documents": 836,
-      "entrySha256": "2bf3fa4908cfe36ef0046ed6f7c32f1d1ac43c619bcf367cd7a57e3257e1e4b4"
+      "documents": 854,
+      "entrySha256": "ac0ee222e32d2a66393a0edb5b091d8db80a3bc823324790fab134bdb0d7fe78"
     }
   },
   "featurePages": {
-    "portal": "de3bb1e54020ea255c07445b4a6fb972da0defc0081ef9c460aa51eeb6147ef6",
-    "entities": "71f649993c3edb43bbbea487259c887196fe50fa9c0156f7fcf47dc9d9878cb6",
-    "atlas": "98c4aec9d90173656dfbc1a10192f7447e23492b08a0ffb305de70c48bc261eb",
-    "chronicle": "6d561d9cbb84dba6298ab65e5a34b940621912cb33e11b055cad16109b1abb48",
-    "graphs": "1cafdae9a16d8fe6b08e343465bcc168a160236a3ef1f334698b033d8d5d491b"
+    "portal": "20254efb32f642f2f3a6799de092d6b0f29eded97add4190c5e5518c1486c3de",
+    "entities": "ce2c87284ab1388fb6e6add5d6311b745ceaa77b13bc8958a751b591dc9fa377",
+    "atlas": "ff231b632d32e7ccedaea7461e6486441ffbb3847660fa64d93baa11b237fc00",
+    "chronicle": "2db0e8fff78a11855caad7e1c82c5b52f3e019e68c0d83a2161afc0344aeae27",
+    "graphs": "bc237aeaaf76e6b703ee2e6b4eb3bfa191d59ab8febf7ff11ced0864da9d13d5"
   }
 }
