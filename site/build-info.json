@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "buildId": "8fc79b8a-d7c4-4272-8649-57d00974c5d7",
+  "buildId": "e1e4d50c-e4a8-4625-9d1f-fbaa8e39bc91",
   "revision": "2d1dbff034d9",
   "counts": {
     "documents": 1094,
@@ -62,7 +62,7 @@
     "world-navigation-v2",
     "world-search-facets"
   ],
-  "builtAt": "2026-12-18T09:44:07.846Z",
+  "builtAt": "2026-12-18T14:26:08.434Z",
   "worldData": {
     "entities.json": "86899881014fcb3db13a78be921f4c03fd82f1961915c48064e37043a2d7c7fb",
     "atlas.json": "70354a2a0e0a0b35b8eb21eaee6e7669a4f2ce24b28a89cd6f70831280ef7384",
@@ -72,22 +72,22 @@
   "searchData": {
     "all": {
       "documents": 1094,
-      "entrySha256": "91ac72e32c9a9902bae493ac79d30a02e274432aab2031c07ca94cb31ebbefb0"
+      "entrySha256": "bbfed01f70bacefae65079e0e3883a509f6f4367d18b170dc428eed563efe0c4"
     },
     "title": {
       "documents": 1094,
-      "entrySha256": "c090ceff4c9fab00090df89f9ee273a36c5b770acad7fc8f3dc04375d0a2f1c4"
+      "entrySha256": "ef516187713c439b2887453e8dc9c4b07ae620c145ed0873bb12b02b7fdc7e34"
     },
     "body": {
       "documents": 1094,
-      "entrySha256": "4918507d7883f2ac60ee2d58bd581593b8b4a8e854f8d1795e1cedd6975a7b9a"
+      "entrySha256": "e006c096fef071230e9509df1fb44dee8143e29b86f5a989f79ad705e45915e3"
     }
   },
   "featurePages": {
-    "portal": "483de7a0dc5545becae24818719cb84298e7e871cf2346ce66b7e19a84468732",
-    "entities": "0f1c3e620387dab56b3f9fe925050fd1a683dfea367b0d3a46e407af93147342",
-    "atlas": "0e6100a8af000d2ddfbd65e7590d28cd9cc1ac867f12a3a51ff9165de55e69e1",
-    "chronicle": "53bb90b01aff693116e1fede78239011fe8525eebd028a1054011e9a48a2ba40",
-    "graphs": "ad3d63f525e5dfd2e097d56a85c66618961a539839ef40ee2d48785e4cf476cc"
+    "portal": "823af141fcee66ccac7a2a9b0420aea9562b7aa82b91d5c69ca0b63b49e07306",
+    "entities": "8d94fc6408268ad2ac0a7e90edc079968e3d0dbc7aff8f1be8d39f99a03262fb",
+    "atlas": "960c845646a0a78f5d8592fcdf96c258701edd9e653d7444c5b992caa2464f09",
+    "chronicle": "70a3fa177a6d318dc771b67c1bfb6cff42c046e6d67729022910ca5330bd4e9b",
+    "graphs": "14eb4da743b4024b02a5d0a390e6256fbf33ff582a67077b8c37de3947713cca"
   }
 }
